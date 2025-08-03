@@ -1,0 +1,27 @@
+<!-- app/views/shared/_sidebar.html.erb -->
+<aside
+  class="hidden md:block w-64 flex-shrink-0 border-r border-gray-700 overflow-y-auto h-full          sidebar dark:bg-black"
+  data-controller="sidebar"
+  >
+  <nav class="p-4 space-y-2">
+    <!-- Example of a section with sublinks -->
+    <div>
+      <%= link_to '#', class: "block cursor-pointer text-sidebar-main hover:text-sidebar-main                      transition-colors duration-150", data: { action: "sidebar#toggleSubmenu", toggle: "sec1" } do %>
+        Getting Started
+      <% end %>
+      <ul id="sec1" data-sidebar-target="submenu" class="ml-4 border-l border-sidebar-sub pl-2 mt-1 hidden">
+        <li>
+          <%= link_to 'Installation', root_path, class: "block text-sidebar-sub hover:text-sidebar-main py-1 px-2", data: { sidebar_target: "link" } %>
+        </li>
+        <li>
+          <%= link_to 'Configuration', '#', class: "block text-sidebar-sub hover:text-sidebar-main py-1 px-2", data: { sidebar_target: "link" } %>
+        </li>
+      </ul>
+    </div>
+    <!-- Example of a section without sublinks -->
+    <div>
+      <%= link_to 'Components List', '#', class: "block text-[#a1a1a1] hover:text-[#EDEDED] transition-all py-1", data: { sidebar_target: "link" } %>
+    </div>
+    <!-- You can add as many sections as you like following this pattern -->
+  </nav>
+</aside>

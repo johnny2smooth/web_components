@@ -1,1 +1,23 @@
 @import "tailwindcss";
+.sidebar {
+  /* hide default scrollbar in Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+.sidebar:hover {
+  /* show scrollbar on hover by changing the thumb colour */
+  scrollbar-color: #4b5563 transparent;
+}
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: transparent;
+  border-radius: 4px;
+}
+.sidebar:hover::-webkit-scrollbar-thumb {
+  background-color: #4b5563; /* dark grey thumb visible only when hovering */
+}
